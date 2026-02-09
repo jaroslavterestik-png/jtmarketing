@@ -1,0 +1,13 @@
+/* TEAM */
+Name: Jaroslav Tichý
+Role: Marketing Specialist & Owner
+Contact: info@jtmarketing.cz
+LinkedIn: https://www.linkedin.com/in/jaroslav-tichy
+
+/* SITE */
+Framework: Next.js
+Language: TypeScript
+Styling: Tailwind CSS
+Hosting: Vercel
+Last updated: 2025
+Standards: HTML5, CSS3
