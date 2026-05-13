@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111111;
+  --color-cta: #e7302a;
+  --color-cta-hover: #cb0000;
+  --color-dark-section: #203a4b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f6f8;
+  color: #111111;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbar for kanban columns */
+.kanban-column {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
